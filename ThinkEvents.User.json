@@ -1,0 +1,76 @@
+[{
+  "_id": "9d0009c7-5752-411e-bd0e-f3a86f73ec9e",
+  "ThinkID": {
+    "thinkIDData": {},
+    "events": []
+  },
+  "Events": [
+    {
+      "eventId": "67bdc44cc36282514c2a02ce",
+      "data": [
+        {
+          "teamId": "67c03e004dcdfc14b729d4f4"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": "e2b73cf0-6beb-42e0-8b5c-5d1616eb59b9",
+  "ThinkID": {
+    "thinkIDData": {},
+    "events": []
+  },
+"Events": [
+    {
+      "eventId": "67bdc44cc36282514c2a02ce",
+      "data": [
+        {
+          "teamId": "67c03e004dcdfc14b729d4f4"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": "03921f3d-b7e7-43c6-aa63-1903134195c5",
+  "ThinkID": {
+    "thinkIDData": {},
+    "events": []
+  },
+  "Events": []
+},
+{
+  "_id": "91ea84fa-8a33-4ef1-82b0-69e90b1e425b",
+  "ThinkID": {
+    "thinkIDData": {},
+    "events": []
+  },
+  "Events": [
+    {
+      "eventId": "67bdc44cc36282514c2a02ce",
+      "data": [
+        {
+          "teamId": "67c03e004dcdfc14b729d4f4"
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": "c59bf716-b538-49ab-bdf6-5ecc83eee560",
+  "ThinkID": {
+    "thinkIDData": {},
+    "events": []
+  },
+  "Events": [
+    {
+      "eventId": "67bdc44cc36282514c2a02ce",
+      "data": [
+        {
+          "teamId": "67c03e004dcdfc14b729d4f4"
+        }
+      ]
+    }
+  ]
+}]
